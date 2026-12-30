@@ -1,7 +1,3 @@
-
-### `.agents/skills/bookworm-session-flow/SKILL.md`
-
-```markdown
 ---
 name: bookworm-session-flow
 description: Use When implementing or changing the study session loop - states and transitions, pipeline step order, diagnostic items, prerequisite tree, analogy step, explain-back attempts, pass and fail rules, session consumption, submission keys, review scheduling, free-plan allowance, or stage timing events. Keywords - session, state machine, diagnosis, explain-back, attempts, Revisit, post-check, delayed check, session consumed, submission key, free plan, race condition, double charge, duplicate submission, network drop, lost response. Paths - src/modules/session-orchestrator/, src/modules/content-repo/, src/contracts/ (Proposed).
@@ -81,3 +77,4 @@ return db.transaction(async (tx) => {
   }
   return scored.value;
 });
+```

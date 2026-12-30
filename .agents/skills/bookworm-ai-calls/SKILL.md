@@ -1,7 +1,3 @@
-
-### `.agents/skills/bookworm-ai-calls/SKILL.md`
-
-```markdown
 ---
 name: bookworm-ai-calls
 description: Use When writing or changing any Gemini call, model routing, timeouts, retries, idempotency keys on AI calls, Zod response checks, safety or refusal handling, fallback model, static fallback, token and cost metadata, or the normalized error contract. Keywords - Gemini, timeout, retry, idempotency key, Zod, fallback model, RETRY_RECOMMENDED, correlationId, CONTRACT_MAX_LATENCY_MS. Paths - src/modules/gemini-adapter/, src/contracts/ (Proposed).
@@ -42,3 +38,4 @@ One adapter is the only door to Gemini. Every AI feature gets the same deadline,
 ```ts
 const r = await adapter.run("analogy", { conceptId, key: `${submissionKey}:analogy:0` });
 if (!r.ok) return r; // { ok:false, error:{ code, message, retryable, correlationId } }
+```

@@ -516,7 +516,7 @@ DEFERRED_STATE_LICENSED_SOURCES_MODE=OUT_OF_SCOPE_BUILD_V1
 Product brief, owner decisions (29 Nov, 6 Dec, and 17 Dec 2026), audit report, and external references in section 4.6.
 
 ### 4.4 AI Agent Pipeline & Failure Handling
-Fixed 12-step supervised pipeline (age-class gate → intake → vision/OCR → confirmation → entity/concept extraction → safety/integrity screen → reference ingestion → retrieval → constrained generation → quality gate → question generation → explain-back scoring → mastery update). The quality gate step runs in `src/modules/session-orchestrator/quality-gate/`.
+Fixed 13-step supervised pipeline (age-class gate → intake → vision/OCR → confirmation → entity/concept extraction → safety/integrity screen → reference ingestion → retrieval → constrained generation → quality gate → question generation → explain-back scoring → mastery update). The quality gate step runs in `src/modules/session-orchestrator/quality-gate/`.
 
 **Failure handling — Timeout and retry (TEST LINE):**
 - *Done when:* Every outbound AI call enforces a hard per-task deadline shared by all of its attempts, makes at most `RETRY_MAX_ATTEMPTS` attempts in total (a persistently failing transient call makes exactly 2 upstream attempts) with exponential backoff and jitter on transient errors only, honours idempotency keys (duplicate keys execute the underlying operation exactly once and return the cached result; a regeneration uses a new key), returns the clean fallback response when attempts are exhausted, and never retries or escalates a safety or policy block or refusal (exactly one upstream call, no use of the fallback model).

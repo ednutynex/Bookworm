@@ -1,9 +1,3 @@
-
----
-
-## 6. `.agents/skills/bookworm-offline-client/SKILL.md`
-
-```markdown
 ---
 name: bookworm-offline-client
 description: Use When building or changing the installable PWA shell, service worker caching, offline saved lessons, queued submissions and sync, local storage limits, sign-out data wipe, read-aloud, the equation keypad, the LaTeX renderer, queue status labels, or the loading/offline/failure/empty screen states. Keywords - PWA, service worker, IndexedDB, offline, queue, sync, storage quota, TTS, read-aloud, equation keypad, LaTeX, F6 keypad, F7, F10. Paths - src/client/, src/contracts/.
@@ -45,3 +39,4 @@ Keep the study loop usable on a basic phone with weak data. Local data stays sma
 Pseudo-code:
 ```ts
 queue.add({ key: newSubmissionKey(), kind: "explainBack", payload, status: "waiting" });
+```

@@ -1,3 +1,5 @@
+> **SUPERSEDED (29 December 2026):** Historical debate log only. For age-gate, level-scope, and DOB storage rules, [`docs/bookworm_prd_v1_4.md`](../bookworm_prd_v1_4.md) (100L–500L included; adult DOB discarded after check → `age_verified_18_plus: true` + timestamp) is the single source of truth.
+
 ## three Fixes from the debate that I accepted
 1. Guardian consent and age gate at 16 (A1-Aisha): added as F1 and F20.
     accepeted AI's decision to include guardian consent due to Nigerian NDPA law in respect of minors' data privacy handling. but this was later dropped to allow only adults to signup.

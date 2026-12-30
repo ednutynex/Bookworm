@@ -49,3 +49,4 @@ it("blocks under-18", async () => {
   expect(await countUsers()).toBe(0);
   expect(auditEvents).toEqual([{ bucket: "UNDER_18" }]); // no dob, ip or email
 });
+```

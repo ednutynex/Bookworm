@@ -1,9 +1,3 @@
-
----
-
-## 7. `.agents/skills/bookworm-rule1-tests/SKILL.md`
-
-```markdown
 ---
 name: bookworm-rule1-tests
 description: Use When the user manually asks to create, run or report the PRD's Rule 1 test lines (vendor identifier, breach response, under-18 block, safety no-escalation, timeout/retry/idempotency, service contract). MANUAL - never load unless the user names this skill. Keywords - Rule 1, test lines, Vitest, contract tests, coverage map, exit code. Paths - tests/, src/contracts/.
@@ -43,3 +37,4 @@ Breach line     -> <test file> -> 10 cases, one per call site -> exit 0
 Safety line     -> <test file> -> 10 cases -> exit 0
 Timeout line    -> <test file> -> 2 attempts, shared deadline -> exit 0
 Contract line   -> <test file> -> schema, error shape, latency -> exit 0
+```

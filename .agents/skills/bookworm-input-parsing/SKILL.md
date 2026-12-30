@@ -1,9 +1,3 @@
-
----
-
-## 5. `.agents/skills/bookworm-input-parsing/SKILL.md`
-
-```markdown
 ---
 name: bookworm-input-parsing
 description: Use When building or changing the capture screen, photo or pasted-text intake, on-device compression, upload checks, the ClamAV malware-scan gate, resumable upload, Gemini reading of equations and circuits, PII masking of uploads, the parse-confirmation screen, or "not yet covered" handling. Keywords - capture, upload, compress, malware scan, ClamAV, OCR, LaTeX, circuit parse, confirm parse, mask, F2, F3. Paths - src/modules/gemini-adapter/ (parse task only), src/contracts/, src/client/.
@@ -48,3 +42,4 @@ const ParsedItem = z.object({
   confidence: z.number().min(0).max(1),
   needsConfirm: z.boolean(),
 });
+```

@@ -1,9 +1,3 @@
-
----
-
-## 2. `.agents/skills/bookworm-measurement/SKILL.md` (new, O-02)
-
-```markdown
 ---
 name: bookworm-measurement
 description: Use When building or changing the daily KPI export, KPI definitions, analytics event schemas, AI cost reconciliation, failure-rate alerts, or the Screen 25 export screen. Keywords - KPI, weekly active learner, WAL, retention, mastery gain, coverage rate, analytics, cost reconciliation, alert, F15, Screen 25. Paths - src/modules/measurement/ (Proposed), tests/ (Proposed).
@@ -37,3 +31,4 @@ Own F15: one daily KPI export, cost reconciliation within 5%, and a failure aler
 ```ts
 // daily export row: counts and durations only
 { date: "2026-12-17", wal: 62, sessionsScored: 140, coverageRate: 0.64, costNgn: 18240 }
+```
